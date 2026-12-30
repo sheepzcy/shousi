@@ -493,10 +493,10 @@ createApp({
     const afdianUrl = 'https://afdian.com/search?q=' + encodeURIComponent('瘦司MC');
 
     const douyinUrl = computed(() =>
-      isPang.value
-        ? 'https://www.douyin.com/user/59479622260'
-        : 'https://www.douyin.com/user/581505006'
-    );
+  isPang.value
+    ? 'https://www.douyin.com/search/' + encodeURIComponent('胖司MC') + '?type=user'
+    : 'https://www.douyin.com/search/' + encodeURIComponent('瘦司MC') + '?type=user'
+);
 
     const fansDisplay = computed(() => {
       const f = isPang.value ? pangStats.fans : stats.fans;
